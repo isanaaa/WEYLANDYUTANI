@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Pixel&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+@import url("https://use.typekit.net/sjw5yik.css");
+
+
+
+body {
+    margin: 0;
+    background-color: black;
+    color: #ffd300;
+    font-family: "bitcount-grid-single-square", "VT323", monospace;
+    font-weight: 400;
+    font-size: 16pt;
+    line-height: 1.25;
+    text-shadow: 0 0 4px rgba(255, 211, 0, 0.5);   /* soft glow like an old screen */
+}
+
+h1, h2 {
+    font-weight: 400;
+    margin: 0 0 0.5em;
+}
+h1 { font-size: 1.6em; letter-spacing: 0.1em; }
+h2 { font-size: 1.2em; }
+
+p { margin: 0 0 0.6em; }
+
+.cont {
+  margin: 1.5em;
+  padding: .5em;
+  border: 1.5px solid #ffd300;
+  box-sizing: border-box;
+  min-width: 760px;
+  height: calc(100vh - 3em);
+  overflow: hidden;
+  
+}
+
+#introSeq {
+    height: 100%;
+    box-sizing: border-box;
+    padding: 2em;
+    overflow-y: auto;                /* if text is too long, scroll inside the box, help from AI */
+}
+
+#skipHint {
+    text-align: right;
+    font-size: 0.7em;
+    opacity: 0.6;
+    margin-bottom: 1em;
+}
+
+#introText {
+    white-space: pre-line;           /* makes \n in the JS string show as a new line, help from AI */
+    margin-bottom: 1.25em;
+}
+
+.promptLine {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.promptLabel {
+    white-space: nowrap;
+}
+
+#terminalInput {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+   color: #ffd300;
+    font-family: "bitcount-grid-single-square", "VT323", monospace;
+    font-weight: 400;
+    font-size: 16pt;
+    text-transform: uppercase;
+    caret-color: #ffd300;
+    caret-shape: block;
+}
+
+#introError {
+    margin-top: 1em;
+}
+
+
+
+#home {
+    height: 100%;
+    display: flex;                   
+    flex-direction: column;
+}
+
+.homeHeader {
+    border-bottom: 1.5px solid #ffd300;
+    padding: 0.25em 0.5em;
+}
+
+.page {
+    flex: 1;                         /* fill the space between header and keybar , help from AI*/
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 15em 1fr;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0.75em 0.5em;
+    border-right: 1.5px solid #ffd300;
+    overflow-y: auto;
+}
+
+.menu li {
+    padding: 0.15em 0.5em;
+}
+.menu li.selected {
+    background-color: #ffd300;
+    color: black;
+    text-shadow: none;
+}
+.entries {
+    padding: 0.75em 1.25em;
+    overflow-y: auto;
+}
+
+
+/*
+.entryTop {
+    display: grid;
+    grid-template-columns: 1fr 12em;
+    gap: 1em;
+    margin-bottom: 1em;
+}
+*/
+.entryBottom {
+    display: grid;
+    grid-template-columns: 1fr 12em;
+    gap: 1em;
+    margin-top: 1em;
+}
+
+
+.keybar {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1.5px solid #ffd300;
+    padding: 0.5em;
+}
+
+.keybar span.active {
+    background-color: #ffd300;
+    color: black;
+    text-shadow: none;
+}
+
+
+
+
+.hidden {
+    display: none !important;
+}
